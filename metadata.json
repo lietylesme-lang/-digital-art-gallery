@@ -1,0 +1,6 @@
+{
+  "name": "ArtGallery",
+  "description": "Galería digital minimalista para artistas principiantes, estudiantes de arte e ilustradores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
